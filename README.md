@@ -1,22 +1,22 @@
 # saas-recon
 
-Skill pour [Claude Code](https://docs.anthropic.com/en/docs/claude-code) qui automatise le **reverse engineering complet de sites et SaaS**, en guidant l'agent à travers 7 phases séquentielles de cartographie.
+Skill para [Claude Code](https://docs.anthropic.com/en/docs/claude-code) que automatiza o **reverse engineering completo de sites e SaaS**, guiando o agente por 7 fases sequenciais de mapeamento.
 
-Basée sur la méthodologie validée dans le projet Clone NaiaFlow REA.
+Baseada na metodologia validada no projeto Clone NaiaFlow REA.
 
-## Ce que fait cette skill
+## O que faz
 
-- Cartographie toutes les routes, composants et flux d'un SaaS/site
-- Capture des screenshots catégorisés de chaque état de l'UI
-- Documente les flux interactifs étape par étape (inscription, création, édition)
-- Extrait les liens, matériaux et contenus de cours/tutoriels
-- Analyse les vidéos promotionnelles pour découvrir le moteur/core du produit
-- Enregistre tout dans Obsidian en format structuré
-- Adapte le processus au type de SaaS (IA, e-commerce, LMS, B2B, social)
+- Mapeia todas as rotas, componentes e fluxos de um SaaS/site
+- Captura screenshots categorizados de cada estado da UI
+- Documenta fluxos interativos passo a passo (cadastro, criação, edição)
+- Extrai links, materiais e conteúdo de cursos/tutoriais
+- Analisa vídeos promocionais para descobrir o motor/core do produto
+- Registra tudo no Obsidian em formato estruturado
+- Adapta o processo ao tipo de SaaS (IA, e-commerce, LMS, B2B, social)
 
-## Installation
+## Instalação
 
-Copiez le dossier `saas-recon/` dans le répertoire des skills de Claude Code :
+Copie a pasta `saas-recon/` para o diretório de skills do Claude Code:
 
 ```bash
 # Linux/macOS
@@ -26,9 +26,9 @@ cp -r saas-recon/ ~/.claude/skills/
 Copy-Item -Recurse saas-recon\ $env:USERPROFILE\.claude\skills\
 ```
 
-## Utilisation
+## Uso
 
-Dans Claude Code, utilisez l'un de ces déclencheurs :
+No Claude Code, use qualquer um destes gatilhos:
 
 - `mapeie este SaaS https://exemplo.com`
 - `utilize a skill saas-recon`
@@ -36,25 +36,25 @@ Dans Claude Code, utilisez l'un de ces déclencheurs :
 - `reverse engineering de https://exemplo.com`
 - `analise esta plataforma`
 
-La skill guidera l'agent à travers les 7 phases automatiquement.
+A skill guiará o agente pelas 7 fases automaticamente.
 
-## Structure
+## Estrutura
 
 ```
 saas-recon/
-└── SKILL.md    # Instructions complètes de la skill (7 phases + checklist)
+└── SKILL.md # Instruções completas da skill (7 fases + checklist)
 ```
 
-## Phases du RE
+## Fases do RE
 
-1. **Setup et Reconnaissance Initiale** — connexion, stack, structure de répertoires
-2. **Cartographie des Routes et Structure** — découverte de toutes les pages
-3. **Capture Systématique de Screenshots** — documentation visuelle complète
-4. **Cartographie des Composants et UI** — catalogue de composants et design tokens
-5. **Flux Interactifs** — documentation étape par étape de chaque flux
-6. **Extraction de Contenu** — cours, tutoriels, liens, matériaux
-7. **Analyse Vidéo + Enregistrement Final** — moteur/core du produit + consolidation dans Obsidian
+1. **Setup e Reconhecimento Inicial** — conexão, stack, estrutura de diretórios
+2. **Mapeamento de Rotas e Estrutura** — descoberta de todas as páginas
+3. **Captura Sistemática de Screenshots** — documentação visual completa
+4. **Mapeamento de Componentes e UI** — catálogo de componentes e design tokens
+5. **Fluxos Interativos** — documentação passo a passo de cada fluxo
+6. **Extração de Conteúdo** — cursos, tutoriais, links, materiais
+7. **Análise de Vídeos + Registro Final** — motor/core do produto + consolidação no Obsidian
 
-## Licence
+## Licença
 
 MIT
